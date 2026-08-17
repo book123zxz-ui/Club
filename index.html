@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MUSIC CLUB — ชมรมดนตรี</title>
+  <meta name="description" content="ชมรมดนตรี — เสียงดนตรี สร้างมิตรภาพ และความทรงจำ" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-dark">
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#home">🎵 MUSIC CLUB</a>
+      <button class="hamburger" id="hamburger" aria-label="เปิดเมนู" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="navlinks" id="navlinks">
+        <a href="#home">หน้าแรก</a>
+        <a href="#about">เกี่ยวกับชมรม</a>
+        <a href="#activities">กิจกรรม</a>
+        <a href="#members">สมาชิก</a>
+        <a href="#join">สมัครเข้าชมรม</a>
+        <a href="#contact">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="kicker">🎵 MUSIC CLUB</div>
+          <h1>เสียงดนตรี สร้างมิตรภาพ และความทรงจำ</h1>
+          <p class="lead">ชมรมสำหรับผู้ที่รักเสียงดนตรี ไม่ว่าคุณจะมีประสบการณ์หรือเป็นมือใหม่ ทุกคนสามารถเข้ามาเรียนรู้และสร้างผลงานร่วมกันได้</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#about">เกี่ยวกับชมรม</a>
+            <a class="btn btn-outline" href="#join">สมัครเข้าชมรม</a>
+          </div>
+        </div>
+
+        <div class="hero-eq" aria-hidden="true">
+          <div class="eq-label">Equalizer</div>
+          <div class="equalizer" id="equalizer">
+            <span class="bar b1"></span>
+            <span class="bar b2"></span>
+            <span class="bar b3"></span>
+            <span class="bar b4"></span>
+            <span class="bar b5"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>เกี่ยวกับชมรม</h2>
+        <p class="muted">ชมรมดนตรีเป็นพื้นที่สำหรับนักเรียนและนักศึกษาที่สนใจดนตรี ได้เข้ามาฝึกฝนทักษะ เรียนรู้การทำงานร่วมกัน และสร้างสรรค์ผลงานดนตรี</p>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-emoji">🎵</div>
+            <h3>ฝึกทักษะดนตรี</h3>
+            <p>พัฒนาทักษะการเล่นและดนตรีพื้นฐาน</p>
+          </article>
+          <article class="card">
+            <div class="card-emoji">🤝</div>
+            <h3>สร้างมิตรภาพ</h3>
+            <p>พบเพื่อนที่มีความสนใจเหมือนกัน</p>
+          </article>
+          <article class="card">
+            <div class="card-emoji">🎤</div>
+            <h3>ฝึกการแสดง</h3>
+            <p>เตรียมการแสดงทั้งงานภายในและภายนอก</p>
+          </article>
+          <article class="card">
+            <div class="card-emoji">🎸</div>
+            <h3>สร้างผลงาน</h3>
+            <p>ร่วมสร้างเพลงและงานโชว์ร่วมกัน</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- OBJECTIVES -->
+    <section id="objectives" class="section alt">
+      <div class="container">
+        <h2>วัตถุประสงค์</h2>
+        <div class="card-grid objectives-grid">
+          <!-- will be rendered by script.js -->
+          <div id="objectives-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOALS -->
+    <section id="goals" class="section">
+      <div class="container">
+        <h2>เป้าหมายของชมรม</h2>
+        <div class="card-grid goals-grid" id="goals-list">
+          <!-- rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTIVITIES -->
+    <section id="activities" class="section alt">
+      <div class="container">
+        <h2>กิจกรรมของชมรม</h2>
+        <div class="card-grid activities-grid" id="activities-list">
+          <!-- rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- MEMBERS -->
+    <section id="members" class="section">
+      <div class="container">
+        <h2>สมาชิกชมรม</h2>
+        <p class="muted">ข้อมูลสามารถแก้ไขได้ง่ายในไฟล์ script.js</p>
+        <div class="card-grid members-grid" id="members-list">
+          <!-- rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section id="schedule" class="section alt">
+      <div class="container">
+        <h2>ตารางกิจกรรม</h2>
+        <div class="schedule-wrapper">
+          <table class="schedule-table" id="schedule-table">
+            <thead>
+              <tr><th>วันที่</th><th>เวลา</th><th>กิจกรรม</th><th>สถานที่</th></tr>
+            </thead>
+            <tbody>
+              <!-- rendered by script.js -->
+            </tbody>
+          </table>
+
+          <div class="schedule-cards" id="schedule-cards" aria-hidden="true">
+            <!-- mobile cards rendered by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWS -->
+    <section id="news" class="section">
+      <div class="container">
+        <h2>ข่าวสาร</h2>
+        <div id="news-list" class="card-grid news-grid">
+          <!-- rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- JOIN -->
+    <section id="join" class="section alt">
+      <div class="container">
+        <h2>สมัครเข้าชมรม</h2>
+        <p class="muted">กรอกข้อมูลด้านล่าง เพื่อติดต่อและสมัครเข้าร่วม</p>
+
+        <form id="join-form" class="form-grid" novalidate>
+          <label>
+            ชื่อ-นามสกุล *
+            <input type="text" name="fullname" id="fullname" required placeholder="สมชาย ใจดี">
+          </label>
+          <label>
+            ชื่อเล่น
+            <input type="text" name="nickname" id="nickname" placeholder="ชื่อเล่น">
+          </label>
+          <label>
+            ระดับชั้น *
+            <input type="text" name="grade" id="grade" required placeholder="ม.4 / ปี 1">
+          </label>
+          <label>
+            สาขาวิชา
+            <input type="text" name="dept" id="dept" placeholder="วิทยาศาสตร์">
+          </label>
+          <label>
+            เครื่องดนตรีที่สนใจ *
+            <input type="text" name="instrument" id="instrument" required placeholder="กีตาร์ / ร้องนำ">
+          </label>
+          <label>
+            ประสบการณ์ด้านดนตรี
+            <input type="text" name="experience" id="experience" placeholder="ไม่มี/เคยเรียน/วงดนตรีโรงเรียน">
+          </label>
+          <label>
+            เบอร์ติดต่อ *
+            <input type="tel" name="phone" id="phone" required placeholder="0XX-XXX-XXXX" pattern="^[0-9\-+\s()]{7,20}$">
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">สมัครเข้าชมรม</button>
+            <button type="reset" class="btn btn-outline">รีเซ็ต</button>
+          </div>
+
+          <div class="form-result" id="form-result" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>ติดต่อชมรม</h2>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-title">🎵 ชมรมดนตรี</div>
+            <p>📍 ห้องดนตรี วิทยาลัย/โรงเรียน</p>
+            <p>📞 โทร: 0XX-XXX-XXXX</p>
+            <p>📧 Email: <a href="mailto:musicclub@example.com">musicclub@example.com</a></p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-title">ช่องทางออนไลน์</div>
+            <p>🔵 Facebook: Music Club</p>
+            <p>🟣 Instagram: @musicclub</p>
+            <p>🟢 LINE: @musicclub</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <strong>MUSIC CLUB</strong>
+          <div class="muted">เสียงดนตรี สร้างมิตรภาพ และความทรงจำ</div>
+        </div>
+        <div class="copyright">© 2026 Music Club. All Rights Reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
